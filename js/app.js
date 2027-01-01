@@ -478,19 +478,17 @@
       S().penalties.length > 0 && [h('h3', {}, '小處罰'), h('ol', {}, S().penalties.map(t => h('li', {}, t)))]] });
     if (pick === 'settings') location.hash = 'settings';
     if (pick === 'keys') dialog({ title: '鍵盤操作', kind: 'sheet', body: h('dl', {}, [
-      [['空白鍵', '→'], '下一步（簡報筆的下一頁也可以）'], [['←'], '上一步'], [['1', '2', '3'], '揭曉時選是照哪一題，0 是跳過'], [['F'], '全螢幕'], [['M'], '音樂'],
+      [['空白鍵', '→'], '下一步（簡報筆的下一頁也可以）'], [['←'], '上一步'], [['1', '2', '3'], '揭曉時選是照哪一題，0 是跳過'], [['F'], '全螢幕'],
     ].map(([ks, what]) => [h('dt', {}, ks.map(k => [h('kbd', {}, k), ' '])), h('dd', {}, what)])) });
     if (pick === 'restart') restart('重新開始？', '重新開始');
   }
 
   // ---------- 工具、鍵盤 ----------
   const next = () => { if (!busy && main && !main.off) main.run(); };
-  const music = () => $('musicBtn').setAttribute('aria-pressed', Music.toggle());
   const full = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(() => toast('這個瀏覽器不能全螢幕，可以按 F11'));
   $('goBtn').onclick = next;
   $('altBtn').onclick = () => { if (!busy && alt) alt.run(); };
   $('backBtn').onclick = undo;
-  $('musicBtn').onclick = music;
   $('fullBtn').onclick = full;
   $('menuBtn').onclick = () => game ? menu() : (location.hash = 'settings');
   document.addEventListener('fullscreenchange', () => { $('fullBtn').textContent = document.fullscreenElement ? '離開全螢幕' : '全螢幕'; });
@@ -499,7 +497,7 @@
   addEventListener('keydown', e => {
     if (stage.hidden || e.ctrlKey || e.metaKey || e.altKey || e.repeat || document.querySelector('dialog')) return;
     if (document.activeElement !== document.body && (e.code === 'Space' || e.code === 'Enter')) return; // 焦點在某個按鈕上，讓它自己反應
-    const act = { Space: next, Enter: next, ArrowRight: next, PageDown: next, ArrowLeft: undo, PageUp: undo, Backspace: undo, KeyF: full, KeyM: music }[e.code];
+    const act = { Space: next, Enter: next, ArrowRight: next, PageDown: next, ArrowLeft: undo, PageUp: undo, Backspace: undo, KeyF: full }[e.code];
     if (act) { e.preventDefault(); act(); }
     else if (/^(Digit|Numpad)[0-3]$/.test(e.code)) choose?.(+e.code.slice(-1) - 1);
   });
