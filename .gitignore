@@ -1,0 +1,6 @@
+# 自己的名單、照片、匯出的設定檔放這裡，不會上傳
+private/
+
+# 系統檔
+.DS_Store
+Thumbs.db

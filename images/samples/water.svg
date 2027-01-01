@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>今天又忘記喝水</title>
+<rect width="480" height="480" fill="#ddd2f0"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M152 62h176l-22 256a16 16 0 0 1-16 16H190a16 16 0 0 1-16-16z" fill="#fff8ec"/>
+<path d="M163 104h154l-17 214a10 10 0 0 1-10 10H190a10 10 0 0 1-10-10z" fill="#a9d3e6" stroke="none"/>
+<path d="M162 104q20 14 39 0t39 0 39 0 39 0" fill="none" stroke="#4d8fb0" stroke-width="6"/>
+<path d="M208 190v12M272 190v12" stroke-width="11"/><path d="M216 244q24-20 48 0" fill="none"/>
+<path d="M284 214q-10 16 0 20t4-20z" fill="#4d8fb0" stroke="none"/>
+<path d="M350 96l24-10M356 132h26M130 96l-24-10M124 132H98"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >今天又忘記喝水</text>
+</svg>

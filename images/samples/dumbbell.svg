@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>辦完會員的那天起</title>
+<rect width="480" height="480" fill="#ffd3ad"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 236h240" stroke-width="30"/><path d="M160 236h160" stroke="#a9d3e6" stroke-width="14"/>
+<rect x="66" y="188" width="38" height="96" rx="12" fill="#2f7d57"/><rect x="376" y="188" width="38" height="96" rx="12" fill="#2f7d57"/>
+<rect x="104" y="160" width="48" height="152" rx="14" fill="#2f7d57"/><rect x="328" y="160" width="48" height="152" rx="14" fill="#2f7d57"/>
+<g stroke="#fff8ec" stroke-width="4" fill="none"><path d="M152 166l112 54M152 166l74 54M152 166l34 54M180 180q-4 14-12 20t-16 8M212 195q-8 18-22 22M238 208q-6 8-14 10"/></g>
+<path d="M276 40v76" stroke-width="4"/>
+<path d="M254 126l-24-14M252 138h-26M256 150l-22 14M298 126l24-14M300 138h26M296 150l22 14" stroke-width="6"/>
+<circle cx="276" cy="138" r="24" fill="#1f2d27"/><circle cx="268" cy="134" r="5" fill="#fff8ec" stroke="none"/><circle cx="284" cy="134" r="5" fill="#fff8ec" stroke="none"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >辦完會員的那天起</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>凌晨三點還在滑</title>
+<rect width="480" height="480" fill="#2c4a6b"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="222" cy="186" r="126" fill="#f4c95d"/>
+<path d="M158 172h44M240 172h44" stroke-width="11"/><path d="M162 194q18 14 36 0M244 194q18 14 36 0" fill="none" stroke-width="5"/>
+<path d="M206 244q16 8 32 0" fill="none"/>
+<circle cx="164" cy="112" r="14" fill="#e2b244" stroke="none"/><circle cx="284" cy="120" r="9" fill="#e2b244" stroke="none"/>
+<rect x="304" y="204" width="76" height="132" rx="14" fill="#1f2d27" transform="rotate(10 342 270)"/>
+<rect x="316" y="220" width="52" height="96" rx="4" fill="#a9d3e6" stroke="none" transform="rotate(10 342 270)"/>
+<path d="M78 76v20M68 86h20M396 92v24M384 104h24M70 292v16M62 300h16" stroke="#fff8ec" stroke-width="6"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#fff8ec" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >凌晨三點還在滑</text>
+</svg>

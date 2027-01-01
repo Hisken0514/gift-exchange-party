@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>一千片，少一片</title>
+<rect width="480" height="480" fill="#ffe3a8"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="106" y="62" width="268" height="268" rx="14" fill="#a9d3e6"/>
+<path d="M106 196V76q0-14 14-14h120v46a24 24 0 1 1 0 44v44h-46a24 24 0 1 0-44 0z" fill="#d8343f"/>
+<path d="M240 196h46a24 24 0 1 1 44 0h44v120q0 14-14 14H240v-46a24 24 0 1 0 0-44z" fill="#2f7d57"/>
+<path d="M106 196h44a24 24 0 1 1 44 0h46v44a24 24 0 1 1 0 44v46H120q-14 0-14-14z" fill="#f4c95d"/>
+<path d="M240 62h120q14 0 14 14v120h-44a24 24 0 1 0-44 0h-46v-44a24 24 0 1 0 0-44z" fill="#ffe3a8" stroke-dasharray="4 16"/>
+<text x="322" y="140" font-size="60" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >？</text>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >一千片，少一片</text>
+</svg>

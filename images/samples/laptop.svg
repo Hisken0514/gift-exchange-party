@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>星期一早上九點</title>
+<rect width="480" height="480" fill="#ddd2f0"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="106" y="92" width="268" height="190" rx="18" fill="#1f2d27"/>
+<rect x="126" y="112" width="228" height="150" rx="6" fill="#a9d3e6" stroke="none"/>
+<path d="M172 176h36M272 176h36" stroke-width="10"/><path d="M178 196q14 10 26 0M278 196q14 10 26 0" fill="none" stroke-width="5"/>
+<path d="M216 230q24-18 48 0" fill="none"/>
+<path d="M64 300h352l-20 34H84z" fill="#fff8ec"/>
+<circle cx="372" cy="96" r="50" fill="#d8343f"/><text x="372" y="110" font-size="40" fill="#fff8ec" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >99+</text>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >星期一早上九點</text>
+</svg>

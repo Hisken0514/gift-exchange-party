@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>每年都只剩一隻</title>
+<rect width="480" height="480" fill="#c5e1ee"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M158 282V160a72 72 0 0 1 144 0v34q18-38 50-28 30 14 10 52l-60 64z" fill="#d8343f"/>
+<rect x="142" y="270" width="176" height="62" rx="18" fill="#fff8ec"/><path d="M180 284v34M218 284v34M256 284v34M290 284v34" stroke="#d9cdb6" stroke-width="6"/>
+<path d="M230 138v76M197 157l66 38M263 157l-66 38" stroke="#fff8ec" stroke-width="9"/>
+<path d="M142 312q-60 8-56-50t44-60" fill="none" stroke="#2f7d57" stroke-width="8"/><path d="M130 202l16-8M130 202l4 18" stroke="#2f7d57" stroke-width="6"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >每年都只剩一隻</text>
+</svg>

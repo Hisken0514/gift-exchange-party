@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>出門前的十分鐘</title>
+<rect width="480" height="480" fill="#bfe0cb"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M206 206l124 124" fill="none" stroke-width="38"/><path d="M206 206l124 124" fill="none" stroke="#f4c95d" stroke-width="22"/>
+<path d="M292 292l28-28M318 318l26-26" fill="none" stroke-width="32"/><path d="M292 292l28-28M318 318l26-26" fill="none" stroke="#f4c95d" stroke-width="16"/>
+<circle cx="164" cy="164" r="68" fill="#f4c95d"/><circle cx="152" cy="152" r="26" fill="#bfe0cb"/>
+<text x="312" y="130" font-size="96" fill="#d8343f" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >？</text><text x="390" y="210" font-size="64" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >？</text><text x="110" y="322" font-size="72" fill="#2f7d57" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >？</text>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >出門前的十分鐘</text>
+</svg>

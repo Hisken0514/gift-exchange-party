@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>再睡五分鐘就好</title>
+<rect width="480" height="480" fill="#c5e1ee"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="164" cy="96" r="40" fill="#f4c95d"/><circle cx="316" cy="96" r="40" fill="#f4c95d"/>
+<path d="M240 92V56M220 52h40"/><path d="M174 290l-24 40M306 290l24 40" stroke-width="14"/>
+<circle cx="240" cy="204" r="114" fill="#d8343f"/><circle cx="240" cy="204" r="82" fill="#fff8ec"/>
+<path d="M240 204v-52M240 204l34 24" stroke-width="10"/>
+<path d="M240 134v8M240 266v8M170 204h8M302 204h8" stroke-width="6"/>
+<path d="M88 156q-18 46 0 92M392 156q18 46 0 92" fill="none"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >再睡五分鐘就好</text>
+</svg>

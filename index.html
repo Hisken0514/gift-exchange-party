@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>禮物交換</title>
+  <meta name="description" content="一台電腦就能主持的禮物交換：抽人、抽禮物、揭曉、投票開獎。">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/stage.css">
+  <link rel="stylesheet" href="css/settings.css">
+  <!-- 字型在背景載入（media 的寫法是為了不擋畫面）；沒有網路就用電腦內建的正黑體 -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" media="print" onload="this.media='all'">
+</head>
+<body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <!-- 活動畫面：1280×720，等比放大到整個螢幕。中間的內容由 js/app.js 依進度換 -->
+  <div class="stage" id="stage">
+    <header class="top">
+      <strong class="brand" id="brand"></strong>
+      <span class="progress" id="progress"></span>
+      <button type="button" class="tool" id="musicBtn" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>音樂</button>
+      <button type="button" class="tool" id="fullBtn">全螢幕</button>
+      <button type="button" class="tool" id="menuBtn">設定</button>
+    </header>
+    <main class="scene" id="scene"></main>
+    <footer class="bottom">
+      <button type="button" class="btn ghost" id="backBtn" hidden>上一步</button>
+      <div class="go">
+        <button type="button" class="btn red big" id="goBtn" hidden></button>
+        <p id="goHint"></p>
+      </div>
+      <button type="button" class="btn ghost" id="altBtn" hidden></button>
+    </footer>
+  </div>
+
+  <!-- 設定頁：內容由 js/settings.js 產生 -->
+  <div class="settings" id="settings" hidden></div>
+
+  <noscript>這個網頁需要開啟 JavaScript 才能用。</noscript>
+
+  <script src="js/defaults.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

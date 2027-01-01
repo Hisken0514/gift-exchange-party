@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>電量 1%，還在滑</title>
+<rect width="480" height="480" fill="#ffe3a8"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="160" y="40" width="160" height="296" rx="28" fill="#1f2d27"/>
+<rect x="176" y="70" width="128" height="236" rx="10" fill="#fff8ec" stroke="none"/>
+<rect x="198" y="112" width="76" height="46" rx="8" fill="none"/>
+<path d="M288 128v14"/><path d="M212 126v18" stroke="#d8343f" stroke-width="10"/>
+<text x="240" y="240" font-size="66" fill="#d8343f" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >1%</text>
+<path d="M356 92l22-16M364 140h28M124 92l-22-16M116 140H88"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >電量 1%，還在滑</text>
+</svg>

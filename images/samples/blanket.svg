@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>冬天的我</title>
+<rect width="480" height="480" fill="#c5e1ee"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 334q-2-62 48-88 2-136 122-142 120 6 122 142 50 26 48 88z" fill="#d8343f"/>
+<path d="M118 246q20 50 4 88M362 246q-20 50-4 88" fill="none"/>
+<path d="M166 318h12M206 290h12M262 290h12M302 318h12M234 320h12M132 292h6M344 292h6" stroke="#fff8ec" stroke-width="12"/>
+<ellipse cx="240" cy="196" rx="70" ry="52" fill="#f6c9a8"/>
+<path d="M212 188v10M268 188v10" stroke-width="11"/><circle cx="240" cy="210" r="9" fill="#d8343f" stroke="none"/>
+<path d="M232 230h16" stroke-width="6"/>
+<path d="M96 92v44M77 103l38 22M115 103l-38 22M386 70v44M367 81l38 22M405 81l-38 22" stroke="#fff8ec" stroke-width="7"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >冬天的我</text>
+</svg>

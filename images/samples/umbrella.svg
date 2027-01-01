@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>又忘在捷運上</title>
+<rect width="480" height="480" fill="#c5e1ee"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240 66V296a34 34 0 0 0 68 0" fill="none" stroke-width="12"/><path d="M240 64V42"/>
+<path d="M90 204a150 142 0 0 1 300 0q-25-30-50 0-25-30-50 0-25-30-50 0-25-30-50 0-25-30-50 0-25-30-50 0z" fill="#d8343f"/>
+<path d="M190 200q4-96 50-134 46 38 50 134" fill="none"/>
+<path d="M112 258l-12 26M170 262l-12 26M350 258l-12 26M396 262l-12 26M130 318l-10 22M382 322l-10 22" stroke="#4d8fb0"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >又忘在捷運上</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>口袋裡的耳機線</title>
+<rect width="480" height="480" fill="#f9c9c0"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M132 92c20 70 170 20 186 92s-130 122-170 62 70-120 148-84 74 130 4 152-172-30-142-92 140-92 190-46 24 92 6 122" fill="none" stroke="#fff8ec" stroke-width="22"/>
+<path d="M132 92c20 70 170 20 186 92s-130 122-170 62 70-120 148-84 74 130 4 152-172-30-142-92 140-92 190-46 24 92 6 122" fill="none" stroke-width="9"/>
+<path d="M330 78q-10 44-26 74" fill="none" stroke-width="9"/>
+<circle cx="126" cy="72" r="28" fill="#fff8ec"/><circle cx="120" cy="68" r="9" fill="#1f2d27"/>
+<circle cx="336" cy="62" r="28" fill="#fff8ec"/><circle cx="342" cy="58" r="9" fill="#1f2d27"/>
+<rect x="338" y="298" width="32" height="40" rx="8" fill="#f4c95d"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >口袋裡的耳機線</text>
+</svg>

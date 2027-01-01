@@ -1,0 +1,100 @@
+/* 設定頁：一般網頁的排法，不跟著活動畫面放大 */
+body.in-settings { background: #f6efdf; color: var(--ink); }
+.settings { display: grid; grid-template-columns: 256px minmax(0, 1fr); min-height: 100vh; }
+
+/* 左邊的分類 */
+.settings nav { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; padding: 34px 20px 28px; background: var(--pine); color: var(--cream); }
+.settings h1 { padding-left: 16px; font-size: 27px; font-weight: 900; }
+.settings nav ul { display: grid; gap: 4px; margin-top: 24px; padding: 0; list-style: none; }
+.settings nav a { display: block; padding: 11px 16px; border-radius: 11px; font-size: 17px; font-weight: 700; color: var(--mist); text-decoration: none; }
+.settings nav a:hover { color: var(--cream); background: rgba(255,255,255,.07); }
+.settings nav a.on { color: var(--gold); background: rgba(255,255,255,.1); }
+.foot { margin-top: auto; }
+.foot .btn { width: 100%; padding: 13px 0; }
+.state { min-height: 24px; margin-bottom: 12px; font-size: 14px; text-align: center; color: var(--mist); }
+
+/* 右邊的表單 */
+.form { width: 100%; max-width: 1180px; margin: 0 auto; padding: 40px 52px 90px; }
+.form section { padding-bottom: 46px; scroll-margin-top: 30px; }
+.form section + section { padding-top: 34px; border-top: 1.5px solid var(--line); }
+.form h2 { margin-bottom: 8px; font-size: 27px; font-weight: 900; color: var(--red); }
+.note { margin-bottom: 20px; max-width: 46em; font-size: 16px; line-height: 1.7; color: var(--ink-2); }
+.alert { margin-bottom: 30px; padding: 14px 20px; border-radius: 13px; background: #fadcd6; color: #7d0a1d; line-height: 1.7; }
+.preview { display: grid; place-items: center; grid-auto-flow: column; justify-content: center; min-height: 124px; margin: 16px 0 24px; padding: 20px 30px; border-radius: 20px; background: radial-gradient(ellipse at 50% 0, var(--pine-2), var(--pine)); color: var(--cream); font-size: 42px; font-weight: 900; line-height: 1.3; }
+.field { display: block; }
+.field b { display: block; margin-bottom: 8px; font-size: 16px; }
+.field small { display: block; margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
+.two { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 20px 24px; margin-top: 20px; }
+.settings input[type="text"], textarea { display: block; width: 100%; padding: 11px 15px; border: 1.5px solid #cec2a5; border-radius: 12px; background: #fff; color: var(--ink); font-size: 17px; line-height: 1.6; }
+textarea { resize: vertical; }
+.settings input[type="text"]:focus, textarea:focus { border-color: var(--pine-2); outline: 3px solid rgba(27,72,49,.22); outline-offset: 0; }
+::placeholder { color: #aea68f; }
+.settings :focus-visible { outline-color: var(--pine-2); }
+.settings nav :focus-visible { outline-color: var(--gold); }
+.row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+.settings .bad { color: var(--red); font-size: 14.5px; font-weight: 700; }
+
+/* 人物卡片。題目：圖片一排三格，文字自己一整排 */
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(296px, 1fr)); gap: 16px; }
+.person { display: flex; flex-direction: column; padding: 14px 14px 9px; border-radius: 18px; background: #fff; box-shadow: 0 0 0 1.5px var(--line); }
+.person.off { background: #efe7d4; }
+.person.off .name { color: #8d8775; }
+.person.off .slots { opacity: .55; }
+.person.drop { box-shadow: 0 0 0 4px var(--pine-2); }
+.head { display: flex; align-items: center; gap: 12px; }
+.settings .name { flex: 1; min-width: 0; padding: 7px 13px; font-size: 19px; font-weight: 700; }
+.switch { display: flex; align-items: center; gap: 8px; font-size: 14.5px; white-space: nowrap; color: var(--ink-2); cursor: pointer; }
+.switch input { position: absolute; opacity: 0; }
+.switch i { position: relative; width: 42px; height: 25px; border-radius: 99px; background: #c9bd9f; transition: background .15s; }
+.switch i::after { content: ''; position: absolute; left: 3px; top: 3px; width: 19px; height: 19px; border-radius: 50%; background: #fff; transition: transform .15s; }
+.switch :checked + i { background: var(--pine-2); }
+.switch :checked + i::after { transform: translateX(17px); }
+.switch :focus-visible + i { outline: 3px solid var(--pine-2); outline-offset: 2px; }
+.slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.slot { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: 11px; overflow: hidden; background: #16291f; }
+.slot img { width: 100%; height: 100%; object-fit: contain; }
+.slot .lost { font-size: 13px; color: var(--mist); }
+.x { position: absolute; right: 5px; top: 5px; width: 29px; height: 29px; padding: 0; border: 0; border-radius: 50%; background: rgba(12,22,17,.72); color: #fff; font-size: 13px; }
+.x:hover { background: var(--red); }
+.say { position: relative; grid-column: 1 / -1; }
+.say textarea { padding: 8px 42px 8px 13px; border-radius: 11px; font-size: 16px; font-weight: 700; line-height: 1.5; resize: none; field-sizing: content; }
+.say ::placeholder { font-weight: 400; }
+.say .x { top: 7px; background: #efe7d4; color: var(--ink-2); }
+.say .x:hover { background: var(--red); color: #fff; }
+.adds { display: flex; gap: 8px; min-height: 44px; }
+.add { position: relative; flex: 1; display: grid; place-items: center; padding: 0; border: 2px dashed #cabd9c; border-radius: 11px; background: none; font-size: 14.5px; font-weight: 700; color: var(--ink-2); cursor: pointer; }
+.add input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.add:hover, .add:focus-within { border-color: var(--pine-2); color: var(--pine-2); }
+.person > .bad { margin-top: 8px; }
+.person > .bad:empty { display: none; }
+.tools { display: flex; gap: 2px; margin-top: auto; padding-top: 7px; }
+.tools button { padding: 5px 9px; border: 0; border-radius: 8px; background: none; font-size: 14.5px; color: var(--ink-2); }
+.tools button:hover:not(:disabled) { background: #f1e9d6; color: var(--ink); }
+.tools button:disabled { opacity: .35; }
+.tools .del { margin-left: auto; color: var(--red); }
+
+/* 選項 */
+fieldset { margin: 0 0 26px; padding: 0; border: 0; }
+legend { margin-bottom: 10px; padding: 0; font-size: 18px; font-weight: 900; }
+.choice { display: flex; gap: 13px; max-width: 640px; margin-bottom: 8px; padding: 12px 17px; border-radius: 13px; background: #fff; box-shadow: 0 0 0 1.5px var(--line); cursor: pointer; }
+.choice:has(:checked) { box-shadow: 0 0 0 2px var(--pine-2); }
+.choice input { flex: none; width: 20px; height: 20px; margin: 4px 0 0; accent-color: var(--pine-2); }
+.choice b { display: block; font-size: 17px; line-height: 1.6; }
+.choice small { display: block; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+
+/* 貼上名單 */
+.in-settings .box-in { max-width: calc(100vw - 32px); }
+.paste .box-in { width: 520px; }
+.paste .box-body { text-align: left; }
+.paste textarea { margin: 12px 0 14px; }
+.paste .choice { margin: 0; color: var(--ink); }
+.in-settings .toast { left: auto; right: 30px; bottom: 30px; transform: none; background: var(--ink); color: #fff; }
+.in-settings .toast button { color: var(--gold); }
+
+@media (max-width: 860px) {
+  .settings { grid-template-columns: 1fr; }
+  .settings nav { position: static; height: auto; }
+  .form { padding: 28px 20px 70px; }
+  .two { grid-template-columns: 1fr; }
+  .foot { margin-top: 20px; }
+}

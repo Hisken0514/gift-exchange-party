@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>說好只去三天兩夜</title>
+<rect width="480" height="480" fill="#ffe3a8"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M194 118V82a16 16 0 0 1 16-16h60a16 16 0 0 1 16 16v36" fill="none" stroke-width="12"/>
+<path d="M132 222q-52 4-72 60 22 22 44 8 12-26 44-32zM350 214q44-10 66 24 4 30-18 34-14-22-48-20z" fill="#a9d3e6"/>
+<path d="M88 148q0-30 30-30h244q30 0 30 30l-6 148q-2 32-32 32H126q-30 0-32-32z" fill="#ef8b4e"/>
+<path d="M91 222h298"/><path d="M160 118v210M320 118v210" stroke-width="14"/>
+<path d="M212 222l6 30 18-18 12 24 14-22 16 12 4-26z" fill="#fff8ec"/>
+<circle cx="146" cy="340" r="10" fill="#1f2d27"/><circle cx="334" cy="340" r="10" fill="#1f2d27"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >說好只去三天兩夜</text>
+</svg>

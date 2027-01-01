@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>冰箱裡的布丁呢？</title>
+<rect width="480" height="480" fill="#c5e1ee"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="240" cy="312" rx="160" ry="26" fill="#fff8ec"/>
+<path d="M170 128h140l38 180H132z" fill="#f4c95d"/>
+<path d="M170 128h140l11 52q-12 26-28 2-16 30-34 0-18 26-36 0-16 28-34 0-16 20-30-2z" fill="#8a5a3c"/>
+<path d="M352 196q-44-8-46 30 -26 6-20 34-22 16 4 48h60z" fill="#c5e1ee" stroke="none"/>
+<path d="M325 196q-20 6-19 30-26 6-20 34-22 16 4 48" fill="none"/>
+<path d="M372 292l42-92" stroke-width="12"/><ellipse cx="422" cy="180" rx="16" ry="24" fill="#fff8ec" transform="rotate(24 422 180)"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >冰箱裡的布丁呢？</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>坐在電腦前的我</title>
+<rect width="480" height="480" fill="#bfe0cb"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M268 262h152v72M268 262" fill="none" stroke-width="12"/>
+<path d="M312 250h84l20-84h-84z" fill="#1f2d27"/><path d="M344 178l-14 58" stroke="#a9d3e6" stroke-width="5"/>
+<path d="M214 306q-96 4-108-82t66-120q48-22 78 16" fill="none" stroke-width="78"/><path d="M214 306q-96 4-108-82t66-120q48-22 78 16" fill="none" stroke="#ef8b4e" stroke-width="62"/>
+<path d="M108 250l44-22M100 192l52 8M128 128l36 38M180 88l14 48M150 292l26-38" stroke="#fff8ec" stroke-width="7"/>
+<path d="M232 316l44-20 4 44z" fill="#ef8b4e"/>
+<circle cx="250" cy="118" r="8" fill="#fff8ec"/><path d="M268 96q40-40 84-22M276 112q40-24 78-2" fill="none" stroke-width="5"/>
+<path d="M206 190q40 12 96 48M190 222q40 10 92 24" fill="none" stroke-width="7"/>
+<path d="M64 336h320"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >坐在電腦前的我</text>
+</svg>

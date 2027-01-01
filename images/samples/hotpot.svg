@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>一鍋解決所有事</title>
+<rect width="480" height="480" fill="#f9c9c0"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92 214H58v36h40M388 214h34v36h-40" fill="none" stroke-width="12"/>
+<path d="M90 196h300v52a88 88 0 0 1-88 88H178a88 88 0 0 1-88-88z" fill="#d8343f"/>
+<ellipse cx="240" cy="194" rx="150" ry="46" fill="#ffdca6"/>
+<circle cx="182" cy="188" r="22" fill="#fff8ec"/><circle cx="222" cy="204" r="20" fill="#fff8ec"/>
+<rect x="254" y="172" width="42" height="34" rx="6" fill="#fff8ec" transform="rotate(-10 275 189)"/>
+<path d="M308 196q8-34 42-22-4 26-42 22z" fill="#2f7d57"/><path d="M130 194q0-22 24-20" fill="none" stroke="#ef8b4e" stroke-width="14"/>
+<path d="M176 136q-14-16 0-32t0-32" fill="none"/><path d="M240 128q-14-16 0-32t0-32" fill="none"/><path d="M304 136q-14-16 0-32t0-32" fill="none"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >一鍋解決所有事</text>
+</svg>

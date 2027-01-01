@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>出門看不到就沒破</title>
+<rect width="480" height="480" fill="#ddd2f0"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M166 44h124v146q0 28 28 42l42 22q42 24 28 64-12 30-54 26l-112-12q-62-8-60-68z" fill="#2f7d57"/>
+<path d="M182 84h92M182 118h92" stroke="#fff8ec" stroke-width="16"/>
+<path d="M176 262q40 0 52 62" fill="none" stroke="#fff8ec" stroke-width="8"/>
+<ellipse cx="346" cy="300" rx="30" ry="26" fill="#f6c9a8"/>
+<path d="M354 288q14 10 8 26" fill="none" stroke-width="5"/>
+<path d="M396 262l20-12M404 296h24M396 330l18 12"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >出門看不到就沒破</text>
+</svg>

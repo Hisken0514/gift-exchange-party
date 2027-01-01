@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<title>那是我的椅子</title>
+<rect width="480" height="480" fill="#f9c9c0"/>
+<g stroke="#1f2d27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="140" y="52" width="200" height="190" rx="36" fill="#2f7d57"/>
+<path d="M240 282v36M168 338l72-22 72 22" stroke-width="14" fill="none"/>
+<rect x="118" y="240" width="244" height="44" rx="20" fill="#2f7d57"/>
+<path d="M152 244q-8-84 50-92h76q58 8 50 92z" fill="#ef8b4e"/>
+<path d="M176 168l-4-52 40 30M304 168l4-52-40 30" fill="#ef8b4e"/><path d="M196 146h88" stroke="#ef8b4e" stroke-width="14"/>
+<path d="M200 184q10 10 20 0M260 184q10 10 20 0" fill="none"/><path d="M232 200h16l-8 9z" fill="#d8343f" stroke-width="5"/>
+<path d="M180 202l-30-4M182 214l-28 6M300 202l30-4M298 214l28 6" stroke-width="5"/>
+<path d="M330 240q46 4 44-34" fill="none" stroke-width="22"/><path d="M330 240q46 4 44-34" fill="none" stroke="#ef8b4e" stroke-width="8"/>
+</g>
+<text x="240" y="430" font-size="38" fill="#1f2d27" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif" font-weight="900" text-anchor="middle" stroke="none" >那是我的椅子</text>
+</svg>
