@@ -55,6 +55,7 @@ window.Store = (function () {
       title: text(s.title ?? D.title, LIMIT.title),
       highlight: text(s.highlight, LIMIT.title),
       host: text(s.host, LIMIT.name),
+      theme: Themes.has(s.theme) ? s.theme : D.theme,
       people: list(s.people).filter(p => p && typeof p === 'object').slice(0, LIMIT.people).map((p, i) => {
         const id = unique(ids, typeof p.id === 'string' && p.id || 'p' + (i + 1)), used = new Set(); // 固定的編號：重新整理後，進行中的那一局才找得到人
         const topics = list(p.topics ?? p.images).map(topic).filter(Boolean).slice(0, LIMIT.topics); // images 是以前的名字

@@ -48,10 +48,18 @@ window.Settings = (function () {
     const el = section('info', '活動資訊', null, preview,
       field('標題', input('title', LIMIT.title, '聖誕禮物交換大會', update)),
       h('div', { class: 'two' },
-        h('label', { class: 'field' }, h('b', {}, '標題裡的金色字'), input('highlight', LIMIT.title, '可以不填', update), warn),
+        h('label', { class: 'field' }, h('b', {}, '標題裡的亮色字'), input('highlight', LIMIT.title, '可以不填', update), warn),
         field('主持人', input('host', LIMIT.name, '可以不填'))));
     update();
     return el;
+  }
+
+  // ---------- 風格 ----------
+  function looksSection() {
+    return section('looks', '風格', '點一下就換，進行到一半也可以。', h('div', { class: 'looks', role: 'radiogroup', 'aria-label': '風格' }, Themes.LIST.map(t => h('label', { class: 'look' },
+      h('input', { type: 'radio', name: 'theme', checked: S().theme === t.id, onchange: () => { S().theme = t.id; Themes.use(t.id); changed(); } }),
+      h('img', { src: `images/${t.id}/thumb.webp`, alt: '', loading: 'lazy' }),
+      h('span', {}, h('b', {}, t.name, h('i', {}, '使用中')), h('small', {}, t.note))))));
   }
 
   // ---------- 人物與題目 ----------
@@ -293,9 +301,10 @@ window.Settings = (function () {
   // ---------- 整頁 ----------
   let playing = false;
   function draw() {
+    Themes.use(S().theme); // 匯入、還原之後風格可能也換了
     const y = root.scrollTop || scrollY;
     const parts = [
-      infoSection(), peopleSection(),
+      infoSection(), looksSection(), peopleSection(),
       section('rules', '規則與處罰', '一行一條。', h('div', { class: 'two' },
         field('活動規則', lines('rules', 8, '每個人分到三個題目，挑一個，照它的意思準備禮物'), '開場畫面和選單裡看得到'),
         field('小處罰', lines('penalties', 8, '大聲唱一首聖誕歌'), '最爛的禮物開出來時，會列在得主下面'))),

@@ -1,7 +1,8 @@
 // 設定檔測試：不管是誰寫的、哪一版存的，讀進來都要能用
 const test = require('node:test');
 const assert = require('node:assert/strict');
-globalThis.window = globalThis; // 這兩個檔案是給瀏覽器用的，掛在 window 上
+globalThis.window = globalThis; // 這些檔案是給瀏覽器用的，掛在 window 上
+require('../js/themes.js');
 require('../js/defaults.js');
 require('../js/store.js');
 const { clean, LIMIT } = globalThis.Store;
@@ -33,4 +34,10 @@ test('編號重複的題目會換一個，不然分不出選了哪一題', () =>
 
 test('打字打出來的題目就算長得像圖片路徑，也還是文字', () => {
   assert.deepEqual(topics([{ id: 'x', text: 'images/a.png' }]), [{ id: 'x', text: 'images/a.png' }]);
+});
+
+test('風格：認得的才留，以前的設定檔沒有就用預設的', () => {
+  assert.equal(clean({ theme: 'glass' }).theme, 'glass');
+  for (const theme of [undefined, null, 7, 'nope', 'toString']) assert.equal(clean({ theme }).theme, globalThis.DEFAULTS.theme);
+  assert.ok(globalThis.Themes.has(globalThis.DEFAULTS.theme));
 });

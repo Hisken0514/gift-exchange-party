@@ -1,47 +1,112 @@
-/* 顏色、按鈕、彈窗：活動畫面和設定頁共用 */
+/* 顏色、字型、按鈕、彈窗：活動畫面和設定頁共用。
+   :root 這一份是「聖誕夜的劇場」，也是每個變數的說明；其他風格在 css/themes.css 只寫不一樣的 */
 :root {
   color-scheme: light;
-  --pine: #0f2a1d; --pine-2: #1b4831; --pine-3: #0a1f15;
-  --red: #c8102e; --red-2: #e63946; --red-shade: #7d0a1d;
-  --gold: #f4c95d;
-  --cream: #fff8ec; --ink: #24332b; --ink-2: #66746b;
-  --mist: #b9cbbd; --line: #e3dac6;
   --s: 1;  /* 活動畫面的放大倍率 */
   --ds: 1; /* 彈窗的放大倍率：活動畫面跟著放大，設定頁維持 1 */
+
+  /* 字型 */
+  --sans: 'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', system-ui, sans-serif;
+  --serif: 'Noto Serif TC', 'Songti TC', 'Microsoft JhengHei', 'PingFang TC', serif;      /* 標題、名字 */
+  --num: 'Playfair Display', 'Bodoni 72', Didot, 'Times New Roman', serif;                /* 號碼、票數 */
+
+  /* 圖 */
+  --art-stage: url(../images/theater/stage.webp); --art-curtain: url(../images/theater/curtain.webp); --art-garland: url(../images/theater/garland.webp); --art-sign: url(../images/theater/sign.webp);
+  --art-rays: url(../images/theater/rays.webp); --art-beam: url(../images/theater/beam.webp);
+  --deco-paper: url(../images/theater/deco-paper.svg); --deco-dark: url(../images/theater/deco-dark.svg); --deco-red: url(../images/theater/deco-red.svg); --deco-line: url(../images/theater/deco-line.svg); /* 紙卡、規則板、主要按鈕、字卡的框 */
+  --lid: 44.6%; /* 禮物盒的圖：盒蓋和盒身的交界 */
+
+  /* 主色 */
+  --pine: #0b2015; --pine-2: #174430; --pine-3: #06130c;
+  --red: #b5122c; --wine: #950f23; --gold: #ecc877;
+  --foil: linear-gradient(176deg, #fff4cf 8%, #f2d48b 34%, #c9983f 55%, #f7de9b 74%, #c08f3e); --foil-fx: drop-shadow(0 2px 2px rgba(0,0,0,.55)); /* 燙金字 */
+
+  /* 直接寫在佈景上的字 */
+  --bg: #040a07; --cream: #fff6e3; --on: #fff6e3; --on-2: #e9e2cd; --on-3: #cfc9b2; --hl: #ffe3a1;
+  --halo: 0 1px 6px rgba(0,0,0,.9); --halo-2: 0 1px 3px #000, 0 0 12px #000; --halo-lg: 0 2px 4px rgba(0,0,0,.5), 0 4px 22px rgba(0,0,0,.8);
+  --shade: radial-gradient(ellipse 75% 75% at 50% 45%, rgba(4,14,9,.36), rgba(3,10,7,.18) 60%, rgba(2,7,5,.45));
+  --shade-deep: radial-gradient(ellipse 60% 70% at 50% 46%, rgba(3,9,6,.45), rgba(1,4,3,.9)); /* 抽禮物時全場暗下來 */
+  --spot: radial-gradient(ellipse 980px 620px at 50% 47%, rgba(2,8,5,.62), rgba(1,4,3,.95)); --tie: radial-gradient(closest-side, rgba(3,12,8,.97) 62%, transparent); /* 得主、平手的底 */
+
+  /* 佈景上的板子 */
+  --tool: rgba(6,19,12,.78); --tool-solid: rgba(6,19,12,.94); --tool-on: #efdcae; --tool-hover: #1a4630; --tool-hover-on: #fff3cf;
+  --panel: linear-gradient(90deg, rgba(5,18,12,.9), rgba(5,18,12,.76)); --faint: rgba(6,18,12,.55); --line: rgba(236,200,119,.26); --line-2: rgba(236,200,119,.42);
+  --well: rgba(0,0,0,.45); --well-edge: inset 0 1px 3px rgba(0,0,0,.8), 0 1px 0 rgba(255,255,255,.07); --lead: rgba(40,64,40,.86);
+  --bar-best: linear-gradient(90deg, #8a6020, #d7a84e 60%, #ffe9ac); --bar-worst: linear-gradient(90deg, #5c0815, #b5122c 60%, #ff7f88); --bar-edge: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -2px 3px rgba(0,0,0,.25);
+  --win-best: linear-gradient(90deg, rgba(92,66,18,.92), rgba(40,32,12,.72)); --win-worst: linear-gradient(90deg, rgba(98,12,26,.9), rgba(44,10,14,.72)); --win-worst-line: #d2475a;
+  --pen: rgba(150,16,36,.62); --pen-line: rgba(255,190,170,.25); --pen-head: #ffb9b4;
+
+  /* 紙：名單、彈窗、選票 */
+  --ink: #2e241a; --ink-2: #75664e;
+  --sheet: linear-gradient(160deg, #fffaf0, #f0e4ca); --sheet-edge: inset 0 0 0 1px #cda862; --sheet-lift: 0 3px 5px rgba(0,0,0,.4), 0 20px 34px rgba(0,0,0,.6); --paper-line: #c9a55f;
+  --field: #fffdf8; --field-line: #d9c596; --field-hover: #f3e3bb; --form: #f5ecd8; --back: rgba(2,8,5,.76);
+  --lift: drop-shadow(0 24px 34px rgba(0,0,0,.65)); --lift-sm: drop-shadow(0 12px 16px rgba(0,0,0,.55)); --lift-box: 0 6px 12px rgba(0,0,0,.45); --prop-fx: drop-shadow(0 14px 14px rgba(0,0,0,.6));
+
+  /* 按鈕、名字 */
+  --btn: linear-gradient(#cb203a, #a30f27 48%, #7f0a1c); --btn-on: #fff6e3; --btn-line: #dcb366; --btn-edge: inset 0 0 0 2px #7f0a1c, inset 0 0 0 3px rgba(255,226,164,.35), 0 4px 10px rgba(0,0,0,.28);
+  --btn-text: 0 1px 0 rgba(0,0,0,.45), 0 0 18px rgba(255,214,140,.35); --btn-fx: drop-shadow(0 7px 12px rgba(0,0,0,.6));
+  --name: linear-gradient(#1f5a40, #113625); --name-on: #fff6e3; --name-edge: inset 0 0 0 1px #b8934a, inset 0 1px 0 1px rgba(255,255,255,.1); --off-on: #a0937a; --off-line: #d9cba8;
+  --penalty-edge: inset 0 0 0 3px #8e0d20, inset 0 0 0 4px rgba(240,207,134,.6); --penalty-hl: #ffdf97; --stamp: #c3132c;
+
+  /* 招牌 */
+  --rod: linear-gradient(90deg, #4f3512, #f3dda2 42%, #a67c35 65%, #5a3c15); --sign-fx: drop-shadow(0 7px 9px rgba(70,34,4,.75));
+  --reel-bg: radial-gradient(ellipse 72% 130% at 50% 50%, #fffdf4 20%, #fdecc0 58%, #dfa64f); --reel-off: rgba(150,88,14,.55);
+  --reel-fade: linear-gradient(rgba(112,62,10,.85), rgba(196,134,50,.28) 22%, transparent 40% 60%, rgba(196,134,50,.28) 78%, rgba(112,62,10,.85));
+
+  /* 禮物、燈光 */
+  --shelf: linear-gradient(#e9c67e 0 1.5px, #8a5630 1.5px, #5b3419 55%, #2f190b); --shelf-fx: 0 16px 20px -4px rgba(0,0,0,.75), 0 3px 4px rgba(0,0,0,.5); --under: rgba(0,0,0,.85);
+  --tag: radial-gradient(circle at 36% 28%, #fffdf5, #f4e6c6 62%, #dcc594); --tag-edge: inset 0 0 0 1.1cqw #b98f43, inset 0 0 0 1.8cqw #fbeec9, 0 1.4cqw 3cqw rgba(0,0,0,.55);
+  --place: linear-gradient(#e9dcbd, #cdba92); --place-edge: inset 0 0 0 1px #a98545, inset 0 1.5px 0 1px #fff4d8, 0 5px 9px rgba(0,0,0,.5); --place-num: #8b6a30;
+  --unlit: brightness(.4) saturate(.8); --lit-fx: brightness(1.08); --dim: brightness(.3) saturate(.7);
+  --glow: rgba(255,205,120,.5); --pool: radial-gradient(closest-side, rgba(255,240,200,.3), rgba(255,214,140,.1) 62%, transparent); --seam: radial-gradient(closest-side, #fffbe6, rgba(255,214,120,.85) 35%, transparent);
+  --halo-light: radial-gradient(closest-side, rgba(255,248,222,.95), rgba(255,214,130,.5) 22%, rgba(255,180,80,.14) 52%, transparent);
+  --flake: radial-gradient(closest-side, #fff, rgba(255,255,255,.7) 40%, transparent); --mote: radial-gradient(closest-side, #ffe9b8, rgba(255,217,140,.5) 50%, transparent);
+  --key: radial-gradient(circle at 36% 28%, #e44a5e, #ab1029 55%, #6d0817); --key-edge: inset 0 0 0 2px #7d0a1c, inset 0 0 0 3.5px #f0cf86, 0 0 0 2px #b98f43, 0 5px 10px rgba(0,0,0,.5);
+
+  /* 字卡的五種底色 */
+  --words-on: #fff0d0; --w0a: #74192b; --w0b: #3d0812; --w1a: #1b4a73; --w1b: #0a1f38; --w2a: #1f5c40; --w2b: #09271a; --w3a: #5a2a61; --w3b: #27102c; --w4a: #7a4717; --w4b: #381d07;
+
+  /* 設定頁左邊 */
+  --nav: linear-gradient(rgba(5,20,12,.28), rgba(4,14,9,.8)); --nav-on: rgba(4,14,9,.72); --nav-pos: 12% 0 / auto 118%;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { height: 100%; }
-body { margin: 0; min-height: 100%; font-family: 'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', system-ui, sans-serif; color: var(--cream); background: var(--pine); }
+body { margin: 0; min-height: 100%; font-family: var(--sans); font-variant-numeric: lining-nums; color: var(--on); background: var(--bg); }
 h1, h2, h3, p, ol, ul { margin: 0; }
 button, input, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 button:disabled { cursor: default; }
 em { font-style: normal; color: var(--gold); }
-:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+:focus-visible { outline: 2.5px solid var(--gold); outline-offset: 3px; }
 
-.btn { border: 0; border-radius: 999px; padding: 12px 26px; font-size: 18px; font-weight: 700; white-space: nowrap; transition: transform .1s, box-shadow .1s, background .15s; }
-.btn.red { background: var(--red); color: #fff; box-shadow: 0 5px 0 var(--red-shade); }
-.btn.red:hover:not(:disabled) { background: var(--red-2); }
-.btn.red:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 var(--red-shade); }
-.btn.line { background: transparent; color: var(--ink-2); box-shadow: inset 0 0 0 1.5px #cabfa8; }
-.btn.line:hover { background: #0000000a; }
-.btn.ghost { background: transparent; color: var(--mist); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.22); }
-.btn.ghost:hover { color: var(--cream); background: rgba(255,255,255,.08); }
-.btn.big { min-width: 260px; height: 66px; padding: 0 52px; font-size: 28px; font-weight: 900; letter-spacing: .06em; box-shadow: 0 7px 0 var(--red-shade); }
-.btn:disabled { opacity: .4; }
+.btn { position: relative; border: 1px solid transparent; border-radius: 5px; padding: 12px 26px; font-size: 18px; font-weight: 700; white-space: nowrap; transition: transform .12s, filter .15s, background .15s; }
+.btn.red { border-color: var(--btn-line); background: var(--btn); color: var(--btn-on); box-shadow: var(--btn-edge); }
+.btn.red:hover:not(:disabled) { filter: brightness(1.14); }
+.btn:active:not(:disabled) { transform: translateY(2px); }
+.btn.line { border-color: var(--field-line); background: transparent; color: var(--ink-2); }
+.btn.line:hover { background: rgba(120,90,30,.08); }
+.btn.ghost { border-color: var(--line-2); background: var(--tool); color: var(--tool-on); }
+.btn.ghost:hover { border-color: var(--gold); color: var(--tool-hover-on); background: var(--tool-hover); }
+/* 主要的那一顆 */
+.btn.big { min-width: 284px; height: 70px; padding: 0 58px; border: 0; border-image: var(--deco-red) 24 fill / 24px; background: none; box-shadow: none; font-family: var(--serif); font-size: 29px; font-weight: 900; letter-spacing: .1em; text-indent: .1em; text-shadow: var(--btn-text); filter: var(--btn-fx); }
+.btn.big:hover:not(:disabled) { filter: var(--btn-fx) brightness(1.1); }
+.btn.big::after { content: ''; position: absolute; inset: 7px; border-radius: 8px; background: linear-gradient(105deg, transparent 44%, rgba(255,236,190,.5) 50%, transparent 56%) 130% 0 / 320% 100% no-repeat; animation: sheen 1.3s .5s ease-in-out both; }
+@keyframes sheen { to { background-position: -30% 0; } }
+.btn:disabled { opacity: .45; }
 
 /* 彈窗 */
 .box { inset: 50% auto auto 50%; width: max-content; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: visible; background: none; color: var(--ink); transform: translate(-50%, -50%) scale(var(--ds)); }
-.box::backdrop { background: rgba(4, 14, 9, .7); }
-.box-in { width: 460px; padding: 34px 36px 30px; border-radius: 26px; background: var(--cream); box-shadow: 0 0 0 6px var(--gold), 0 30px 80px rgba(0,0,0,.5); text-align: center; animation: box-in .22s ease-out; }
-@keyframes box-in { from { transform: scale(.94); opacity: 0; } }
-.box h2 { font-size: 28px; font-weight: 900; line-height: 1.35; }
+.box::backdrop { background: var(--back); animation: veil .25s; }
+@keyframes veil { from { opacity: 0; } }
+.box-in { width: 470px; padding: 36px 40px 32px; border: 0; border-image: var(--deco-paper) 24 fill / 26px; filter: var(--lift); text-align: center; animation: box-in .3s cubic-bezier(.2,.9,.3,1); }
+@keyframes box-in { from { transform: translateY(22px) scale(.97); opacity: 0; } }
+.box h2 { font-family: var(--serif); font-size: 28px; font-weight: 900; line-height: 1.35; }
 .box-body { margin-top: 12px; font-size: 18px; line-height: 1.7; color: var(--ink-2); }
 .box-act { display: flex; justify-content: center; gap: 14px; margin-top: 26px; }
 .box :focus-visible { outline-color: var(--pine-2); }
 
 /* 一句話提示 */
-.toast { position: fixed; z-index: 20; left: 50%; bottom: calc(128px * var(--ds)); transform: translateX(-50%) scale(var(--ds)); transform-origin: bottom; display: flex; align-items: center; gap: 16px; padding: 12px 24px; border-radius: 999px; background: var(--cream); color: var(--ink); font-size: 18px; font-weight: 700; white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,.4); animation: toast .25s ease-out; }
-@keyframes toast { from { opacity: 0; translate: 0 14px; } }
+.toast { position: fixed; z-index: 20; left: 50%; bottom: calc(128px * var(--ds)); transform: translateX(-50%) scale(var(--ds)); transform-origin: bottom; display: flex; align-items: center; gap: 16px; padding: 12px 26px; border-radius: 5px; background: var(--sheet); color: var(--ink); font-size: 18px; font-weight: 700; white-space: nowrap; box-shadow: inset 0 0 0 1px var(--paper-line), var(--lift-box); animation: toast .3s cubic-bezier(.2,.9,.3,1); }
+@keyframes toast { from { opacity: 0; translate: 0 16px; } }
 .toast button { margin: -12px -24px -12px -16px; padding: 12px 24px 12px 16px; border: 0; background: none; font-weight: 900; color: var(--red); text-decoration: underline; text-underline-offset: 4px; }
