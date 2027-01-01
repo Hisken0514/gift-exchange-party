@@ -39,5 +39,5 @@ test('打字打出來的題目就算長得像圖片路徑，也還是文字', ()
 test('風格：認得的才留，以前的設定檔沒有就用預設的', () => {
   assert.equal(clean({ theme: 'glass' }).theme, 'glass');
   for (const theme of [undefined, null, 7, 'nope', 'toString']) assert.equal(clean({ theme }).theme, globalThis.DEFAULTS.theme);
-  assert.ok(globalThis.Themes.has(globalThis.DEFAULTS.theme));
+  assert.equal(globalThis.Themes.LIST[0].id, globalThis.DEFAULTS.theme);
 });

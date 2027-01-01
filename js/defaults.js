@@ -6,7 +6,7 @@ window.DEFAULTS = {
   title: '聖誕禮物交換大會',
   highlight: '聖誕', // 標題裡要變金色的字
   host: '',
-  theme: 'theater', // 風格：theater 劇場｜crayon 蠟筆｜flat 雜誌插畫｜paper 紙雕｜glass 彩色玻璃｜pixel 電子寵物機
+  theme: 'paper', // 風格：theater 劇場｜crayon 蠟筆｜flat 雜誌插畫｜paper 紙雕｜glass 彩色玻璃｜pixel 電子寵物機
   people: [
     { name: '小明', topics: ['images/samples/battery.svg', 'images/samples/clock.svg', 'images/samples/noodles.svg'] },
     { name: '小美', topics: ['images/samples/blanket.svg', 'images/samples/mitten.svg', '聞起來很香的東西'] },
